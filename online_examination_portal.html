@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-TEC Education — Diploma in Digital Marketing (DDM) Online Exam</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .font-mono-timer {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        /* Custom scrollbar for question palette & review */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        @keyframes pulse-urgent {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+            }
+            50% {
+                transform: scale(1.03);
+                box-shadow: 0 0 0 8px rgba(239, 68, 68, 0);
+            }
+        }
+        .timer-critical {
+            animation: pulse-urgent 1.2s infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+    <!-- ==================== 1. WELCOME / SETUP SCREEN ==================== -->
+    <div id="setup-screen" class="flex-grow flex items-center justify-center p-4 sm:p-6 lg:p-8">
+        <div class="max-w-3xl w-full bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+            <!-- Top Accent Banner -->
+            <div class="bg-gradient-to-r from-indigo-700 via-indigo-600 to-blue-600 px-6 py-8 sm:px-10 text-white">
+                <div class="flex flex-wrap items-center gap-2.5 mb-3">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/20 backdrop-blur-sm tracking-wide uppercase">
+                        G-TEC Education • ISO 9001:2015 Certified
+                    </span>
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-400/20 text-emerald-100 border border-emerald-300/30">
+                        Live 1-Hour Auto-Submit Timer
+                    </span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                    G-TEC Education — Diploma in Digital Marketing (DDM) Online Examination
+                </h1>
+                <p class="mt-2 text-indigo-100 text-sm sm:text-base">
+                    Total Marks: 50 (25 MCQs × 2 Marks each) &nbsp;|&nbsp; Duration: 60 Minutes (1 Hour) &nbsp;|&nbsp; Auto-submits on timeout.
+                </p>
+            </div>
+
+            <div class="p-6 sm:p-10 space-y-7">
+                <!-- Key Exam Metrics Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Total Marks</div>
+                        <div class="mt-1 text-2xl font-extrabold text-indigo-600">50</div>
+                        <div class="text-xs text-slate-400 mt-0.5">Pass: 20 (40%)</div>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Questions</div>
+                        <div class="mt-1 text-2xl font-extrabold text-slate-800">25 MCQs</div>
+                        <div class="text-xs text-slate-400 mt-0.5">2 Marks Each</div>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Duration</div>
+                        <div class="mt-1 text-2xl font-extrabold text-amber-600">60 Mins</div>
+                        <div class="text-xs text-slate-400 mt-0.5">01:00:00 Strict</div>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-center">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Negative Mark</div>
+                        <div class="mt-1 text-2xl font-extrabold text-emerald-600">None</div>
+                        <div class="text-xs text-slate-400 mt-0.5">0 Penalty</div>
+                    </div>
+                </div>
+
+                <!-- DDM Syllabus Module Breakdown Preview -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="rounded-xl border border-blue-200/80 bg-blue-50/50 p-4">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Module I (Q1 – Q15)</span>
+                            <span class="text-xs font-semibold text-blue-600 bg-blue-100 px-2 py-0.5 rounded-md">30 Marks</span>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900">Graphic Design & Web Technologies</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                            Adobe Photoshop (Q1–Q4), Adobe Illustrator (Q5–Q7), HTML & HTML5 (Q8–Q11), WordPress (Q12–Q15).
+                        </p>
+                    </div>
+                    <div class="rounded-xl border border-purple-200/80 bg-purple-50/50 p-4">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-purple-700">Module II (Q16 – Q25)</span>
+                            <span class="text-xs font-semibold text-purple-600 bg-purple-100 px-2 py-0.5 rounded-md">20 Marks</span>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900">Digital Marketing, Social Media & SEO</h3>
+                        <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                            DM Overview, Mobile & Video (Q16–Q18), Social Media Marketing (Q19–Q22), Email, Content & SEO (Q23–Q25).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Exam Rules & Instructions -->
+                <div class="bg-indigo-50/60 border border-indigo-100 rounded-xl p-5">
+                    <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900 flex items-center gap-2 mb-3">
+                        <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Important Examination Instructions
+                    </h2>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></span>
+                            <span>Questions are arranged sequentially across <strong>DDM Module I</strong> (Q1–Q15) and <strong>DDM Module II</strong> (Q16–Q25), carrying <strong>2 marks each</strong> (Total: 50 Marks).</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></span>
+                            <span>You have exactly <strong>1 Hour (60 Minutes)</strong> to complete the exam. The countdown timer starts immediately upon clicking <em>"Start 1-Hour Exam"</em>.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></span>
+                            <span><strong>Automatic Submission:</strong> If the timer reaches <code class="px-1.5 py-0.5 bg-white rounded border border-slate-200 text-xs font-mono">00:00:00</code>, all inputs will be locked and your selected answers will be automatically submitted.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-indigo-600 mt-2 shrink-0"></span>
+                            <span>Use the <strong>Question Palette</strong> to jump between questions or mark questions for review before final submission.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Candidate Details Form -->
+                <form id="candidate-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="candidate-name" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                Candidate Full Name <span class="text-rose-500">*</span>
+                            </label>
+                            <input type="text" id="candidate-name" required placeholder="e.g., Aarav Nair"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+                        </div>
+                        <div>
+                            <label for="candidate-id" class="block text-sm font-semibold text-slate-700 mb-1.5">
+                                Roll / Registration Number <span class="text-rose-500">*</span>
+                            </label>
+                            <input type="text" id="candidate-id" required placeholder="e.g., GTEC-DDM-2026-104"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition">
+                        </div>
+                    </div>
+
+                    <!-- Inline Validation Alert -->
+                    <div id="setup-error" class="hidden rounded-xl bg-rose-50 border border-rose-200 p-3.5 text-sm text-rose-700 font-medium flex items-center gap-2">
+                        <svg class="w-5 h-5 text-rose-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span>Please enter both your Full Name and Roll/Registration Number to begin.</span>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-100">
+                        <label class="flex items-center gap-2.5 text-sm text-slate-600 cursor-pointer select-none">
+                            <input type="checkbox" id="agree-terms" checked class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500 border-slate-300">
+                            <span>I agree to abide by the examination rules.</span>
+                        </label>
+
+                        <button type="submit"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white font-semibold shadow-lg shadow-indigo-600/25 transition-all cursor-pointer">
+                            <span>Start 1-Hour Exam</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 2. ACTIVE EXAM INTERFACE ==================== -->
+    <div id="exam-screen" class="hidden flex-col min-h-screen">
+        <!-- Top Sticky Header -->
+        <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+                <!-- Exam & Candidate Info -->
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-lg shrink-0 shadow-sm">
+                        50
+                    </div>
+                    <div class="truncate">
+                        <h1 class="text-sm sm:text-base font-bold text-slate-900 truncate">
+                            G-TEC DDM Online Examination (50 Marks)
+                        </h1>
+                        <div class="flex items-center gap-2 text-xs text-slate-500 truncate">
+                            <span id="display-candidate-name" class="font-medium text-slate-700">Candidate</span>
+                            <span>•</span>
+                            <span id="display-candidate-id" class="font-mono text-slate-600">ID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Countdown Timer & Submit Button -->
+                <div class="flex items-center gap-3 sm:gap-4 ml-auto">
+                    <!-- Timer Pill -->
+                    <div id="timer-container"
+                        class="flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-slate-900 text-white border border-slate-800 transition-colors duration-300">
+                        <svg id="timer-icon" class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <div>
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400 leading-none font-semibold">Time Left</div>
+                            <div id="timer-display" class="font-mono-timer text-base sm:text-lg font-bold tracking-wider leading-tight">
+                                01:00:00
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button id="open-submit-modal-btn" type="button"
+                        class="px-4 sm:px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                        Submit Exam
+                    </button>
+                </div>
+            </div>
+
+            <!-- Subtle Progress Bar -->
+            <div class="w-full bg-slate-100 h-1.5">
+                <div id="exam-progress-bar" class="bg-indigo-600 h-1.5 transition-all duration-300" style="width: 0%"></div>
+            </div>
+        </header>
+
+        <!-- Main Exam Content Grid -->
+        <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+                <!-- Left / Main Question Workspace (8 cols on desktop) -->
+                <div class="lg:col-span-8 space-y-5">
+                    <!-- View Mode Switcher & Question Meta Bar -->
+                    <div class="bg-white rounded-2xl border border-slate-200 px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span id="question-counter-badge" class="px-3 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-bold text-sm">
+                                Question 1 of 25
+                            </span>
+                            <span id="question-module-badge" class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200/70 font-bold text-xs">
+                                Module I
+                            </span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600">
+                                +2 Marks
+                            </span>
+                            <span id="question-category-badge" class="text-xs font-semibold text-slate-600 bg-slate-50 border border-slate-200/70 px-2.5 py-1 rounded-md">
+                                Adobe Photoshop
+                            </span>
+                        </div>
+
+                        <!-- Toggle Single Question vs All Questions View -->
+                        <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200/70">
+                            <button type="button" id="view-single-btn"
+                                class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-indigo-700 shadow-sm transition cursor-pointer">
+                                Single View
+                            </button>
+                            <button type="button" id="view-all-btn"
+                                class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer">
+                                All Questions
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SINGLE QUESTION CARD VIEW -->
+                    <div id="single-question-container" class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+                        <div class="p-6 sm:p-8">
+                            <!-- Question Text -->
+                            <h2 id="question-text" class="text-lg sm:text-xl font-bold text-slate-900 leading-relaxed mb-6">
+                                Loading question...
+                            </h2>
+
+                            <!-- Options List -->
+                            <div id="options-container" class="space-y-3.5" role="radiogroup" aria-label="Answer Options">
+                                <!-- Options injected dynamically via JS -->
+                            </div>
+                        </div>
+
+                        <!-- Question Action Footer -->
+                        <div class="bg-slate-50 border-t border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-2.5">
+                                <button type="button" id="mark-review-btn"
+                                    class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-800 text-xs sm:text-sm font-semibold transition cursor-pointer">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/>
+                                    </svg>
+                                    <span id="mark-review-text">Mark for Review & Next</span>
+                                </button>
+
+                                <button type="button" id="clear-response-btn"
+                                    class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 text-xs sm:text-sm font-semibold transition cursor-pointer">
+                                    Clear Response
+                                </button>
+                            </div>
+
+                            <div class="flex items-center gap-2.5 ml-auto">
+                                <button type="button" id="prev-question-btn"
+                                    class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 disabled:opacity-40 disabled:cursor-not-allowed text-slate-700 text-xs sm:text-sm font-semibold transition cursor-pointer">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                                    </svg>
+                                    <span>Previous</span>
+                                </button>
+
+                                <button type="button" id="next-question-btn"
+                                    class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer">
+                                    <span>Save & Next</span>
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ALL QUESTIONS LIST VIEW (Hidden by default) -->
+                    <div id="all-questions-container" class="hidden space-y-5">
+                        <!-- All 25 questions rendered here when toggled -->
+                    </div>
+                </div>
+
+                <!-- Right Sidebar: Question Navigation Palette (4 cols on desktop) -->
+                <aside class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sticky top-24">
+                    <div class="flex items-center justify-between pb-3.5 border-b border-slate-100">
+                        <h3 class="font-bold text-slate-900 text-base">Question Palette</h3>
+                        <span id="palette-answered-summary" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700">
+                            0 / 25 Answered
+                        </span>
+                    </div>
+
+                    <!-- Status Legend -->
+                    <div class="grid grid-cols-2 gap-2.5 py-3.5 text-xs text-slate-600 border-b border-slate-100">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-emerald-500 inline-block shrink-0"></span>
+                            <span>Answered (<strong id="count-answered">0</strong>)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-amber-400 inline-block shrink-0"></span>
+                            <span>Marked Review (<strong id="count-review">0</strong>)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-rose-100 border border-rose-300 inline-block shrink-0"></span>
+                            <span>Unanswered (<strong id="count-unanswered">0</strong>)</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-slate-100 border border-slate-300 inline-block shrink-0"></span>
+                            <span>Not Visited (<strong id="count-not-visited">25</strong>)</span>
+                        </div>
+                    </div>
+
+                    <!-- 25 Numbered Buttons Grid -->
+                    <div id="question-palette-grid" class="grid grid-cols-5 gap-2.5 py-4">
+                        <!-- Palette buttons generated via JS -->
+                    </div>
+
+                    <!-- Module Quick Jump Legend -->
+                    <div class="pb-3.5 text-[11px] text-slate-500 flex items-center justify-between border-t border-slate-100 pt-3">
+                        <span><strong class="text-blue-700">Q1–15:</strong> Module I (Design & Web)</span>
+                        <span><strong class="text-purple-700">Q16–25:</strong> Module II (DM & SEO)</span>
+                    </div>
+
+                    <!-- Sidebar Quick Submit -->
+                    <div class="pt-3 border-t border-slate-100">
+                        <button type="button" id="sidebar-submit-btn"
+                            class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition cursor-pointer">
+                            Review & Finish Exam
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <!-- ==================== 3. CONFIRMATION MODAL (MANUAL SUBMIT) ==================== -->
+    <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-slate-200 animate-fade-in">
+            <div class="w-12 h-12 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900">Submit Examination?</h3>
+            <p class="text-sm text-slate-600 mt-1.5">
+                Once submitted, you will not be able to change your answers. Here is your current attempt summary:
+            </p>
+
+            <!-- Summary Breakdown -->
+            <div class="my-5 bg-slate-50 rounded-xl p-4 border border-slate-200/80 space-y-2.5 text-sm">
+                <div class="flex justify-between">
+                    <span class="text-slate-600">Total Questions:</span>
+                    <span class="font-bold text-slate-900">25</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-emerald-700 font-medium">Answered Questions:</span>
+                    <span id="modal-answered-count" class="font-bold text-emerald-700">0</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-amber-700 font-medium">Marked for Review:</span>
+                    <span id="modal-review-count" class="font-bold text-amber-700">0</span>
+                </div>
+                <div class="flex justify-between pt-2 border-t border-slate-200">
+                    <span class="text-rose-600 font-medium">Unanswered / Skipped:</span>
+                    <span id="modal-unanswered-count" class="font-bold text-rose-600">25</span>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-end gap-3">
+                <button type="button" id="cancel-submit-btn"
+                    class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 text-sm font-semibold transition cursor-pointer">
+                    Continue Exam
+                </button>
+                <button type="button" id="confirm-submit-btn"
+                    class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold shadow-sm transition cursor-pointer">
+                    Yes, Submit Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 4. TIMEOUT AUTO-SUBMIT MODAL ==================== -->
+    <div id="timeout-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-rose-500 text-center">
+            <div class="w-16 h-16 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-9 h-9" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+            <span class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-bold uppercase tracking-wider mb-2">
+                00:00:00 — Time Expired
+            </span>
+            <h3 class="text-2xl font-extrabold text-slate-900">Time's Up!</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Your 1-hour examination duration has ended. All inputs have been locked and your responses have been <strong>automatically submitted</strong>.
+            </p>
+            <button type="button" id="view-timeout-results-btn"
+                class="mt-6 w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-md transition cursor-pointer">
+                View Scorecard & Answer Key
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== 5. RESULTS & DETAILED REVIEW DASHBOARD ==================== -->
+    <div id="results-screen" class="hidden flex-col min-h-screen pb-12">
+        <!-- Results Header -->
+        <div class="bg-slate-900 text-white py-8 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+            <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2.5 mb-2">
+                        <span id="submission-reason-badge" class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                            Submitted Manually
+                        </span>
+                        <span id="result-candidate-info" class="text-xs text-slate-400 font-mono">
+                            Candidate • ID
+                        </span>
+                    </div>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Examination Scorecard & Review</h1>
+                </div>
+
+                <button type="button" id="retake-exam-btn"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-sm font-semibold border border-white/15 transition cursor-pointer shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                    </svg>
+                    <span>Retake Exam</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 -mt-6 space-y-8">
+            <!-- Top Scorecard Summary Card -->
+            <div class="bg-white rounded-2xl shadow-lg border border-slate-200 p-6 sm:p-8 space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+                    <!-- Score Circle / Hero Box -->
+                    <div class="md:col-span-5 flex flex-col items-center justify-center p-6 rounded-2xl bg-slate-50 border border-slate-200/80 text-center">
+                        <span id="pass-fail-badge" class="px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-3">
+                            PASSED
+                        </span>
+                        <div class="text-5xl font-black text-slate-900 tracking-tight">
+                            <span id="final-score">0</span><span class="text-2xl font-bold text-slate-400">/50</span>
+                        </div>
+                        <div class="mt-2 text-sm font-semibold text-slate-600">
+                            Percentage: <span id="final-percentage" class="text-indigo-600 font-bold">0%</span>
+                        </div>
+                        <div class="mt-1 text-xs text-slate-400">
+                            Passing Threshold: 20 / 50 (40%)
+                        </div>
+                    </div>
+
+                    <!-- Detailed Metrics Grid -->
+                    <div class="md:col-span-7 grid grid-cols-2 gap-4">
+                        <div class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200/70">
+                            <div class="text-xs font-semibold uppercase text-emerald-800">Correct Answers</div>
+                            <div id="stat-correct" class="text-2xl font-extrabold text-emerald-600 mt-1">0</div>
+                            <div class="text-xs text-emerald-700/80 mt-0.5">+2 marks each</div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-rose-50/70 border border-rose-200/70">
+                            <div class="text-xs font-semibold uppercase text-rose-800">Wrong Answers</div>
+                            <div id="stat-wrong" class="text-2xl font-extrabold text-rose-600 mt-1">0</div>
+                            <div class="text-xs text-rose-700/80 mt-0.5">0 negative marks</div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="text-xs font-semibold uppercase text-slate-600">Unattempted</div>
+                            <div id="stat-unattempted" class="text-2xl font-extrabold text-slate-700 mt-1">0</div>
+                            <div class="text-xs text-slate-500 mt-0.5">Skipped questions</div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-indigo-50/70 border border-indigo-200/70">
+                            <div class="text-xs font-semibold uppercase text-indigo-800">Time Taken</div>
+                            <div id="stat-time-taken" class="text-2xl font-extrabold text-indigo-600 font-mono-timer mt-1">00:00</div>
+                            <div class="text-xs text-indigo-700/80 mt-0.5">Out of 60:00 mins</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Module-Wise Performance Breakdown (Module I vs Module II) -->
+                <div class="pt-6 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-4 rounded-xl bg-blue-50/50 border border-blue-200/80">
+                        <div class="flex items-center justify-between mb-2">
+                            <div>
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-blue-700">Module I Performance</span>
+                                <h3 class="text-sm font-bold text-slate-900">Graphic Design & Web Technologies (Q1–Q15)</h3>
+                            </div>
+                            <span id="mod1-score-text" class="text-lg font-extrabold text-blue-700">0 / 30</span>
+                        </div>
+                        <div class="w-full bg-blue-100 rounded-full h-2 overflow-hidden">
+                            <div id="mod1-progress-bar" class="bg-blue-600 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                        <div id="mod1-detail-text" class="text-xs text-slate-600 mt-2">0 of 15 questions correct</div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-purple-50/50 border border-purple-200/80">
+                        <div class="flex items-center justify-between mb-2">
+                            <div>
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-purple-700">Module II Performance</span>
+                                <h3 class="text-sm font-bold text-slate-900">Digital Marketing, SMM & SEO (Q16–Q25)</h3>
+                            </div>
+                            <span id="mod2-score-text" class="text-lg font-extrabold text-purple-700">0 / 20</span>
+                        </div>
+                        <div class="w-full bg-purple-100 rounded-full h-2 overflow-hidden">
+                            <div id="mod2-progress-bar" class="bg-purple-600 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
+                        </div>
+                        <div id="mod2-detail-text" class="text-xs text-slate-600 mt-2">0 of 10 questions correct</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Answer Key & Explanations -->
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="text-xl font-bold text-slate-900">Detailed Answer Key & Review</h2>
+                    <!-- Filter Pills -->
+                    <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                        <button type="button" data-filter="all" class="review-filter-btn px-3 py-1.5 rounded-lg bg-slate-900 text-white cursor-pointer">All (25)</button>
+                        <button type="button" data-filter="correct" class="review-filter-btn px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Correct</button>
+                        <button type="button" data-filter="wrong" class="review-filter-btn px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Incorrect</button>
+                        <button type="button" data-filter="unattempted" class="review-filter-btn px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer">Unattempted</button>
+                    </div>
+                </div>
+
+                <div id="review-list-container" class="space-y-4">
+                    <!-- Review cards injected via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+    <script>
+        /**
+         * 25 Official Question-Bank Multiple-Choice Questions (2 Marks Each = 50 Marks Total)
+         * Sourced directly from G-TEC Official Question Banks (Photoshop.pdf, QB_Adobe illustrator_Ver 7.0.pdf,
+         * HTML-QSet-v1.0.0523.pdf, WordPress-QSet-v1.0.0523.pdf, QB_Digital Marketing_Ver 7.0.pdf,
+         * and Digital Marketing-QSet-v1.0.0523.pdf) arranged in strict DDM Syllabus order:
+         *   Module I (Q1–Q15, 30 Marks): Photoshop (Q1–4), Illustrator (Q5–7), HTML & HTML5 (Q8–11), WordPress (Q12–15)
+         *   Module II (Q16–Q25, 20 Marks): DM Overview, Mobile & Video (Q16–18), Social Media (Q19–22), Email & SEO (Q23–25)
+         */
+        const EXAM_QUESTIONS = [
+            // ==================== MODULE I: ADOBE PHOTOSHOP (Q1 - Q4, 8 Marks) ====================
+            {
+                id: 1,
+                module: "Module I",
+                category: "Adobe Photoshop",
+                question: "Which blend mode makes an image darker?",
+                options: [
+                    "Overlay",
+                    "Screen",
+                    "Multiply",
+                    "Hard Light"
+                ],
+                correctIndex: 2,
+                explanation: "The Multiply blend mode multiplies the base color by the blend color, always resulting in a darker color (except when blending with pure white)."
+            },
+            {
+                id: 2,
+                module: "Module I",
+                category: "Adobe Photoshop",
+                question: "What does the Healing Brush tool do?",
+                options: [
+                    "Remove noise",
+                    "Apply filters",
+                    "Retouch blemishes",
+                    "Add text"
+                ],
+                correctIndex: 2,
+                explanation: "The Healing Brush tool is used to retouch blemishes and imperfections by matching the texture, lighting, transparency, and shading of sampled pixels to the target area."
+            },
+            {
+                id: 3,
+                module: "Module I",
+                category: "Adobe Photoshop",
+                question: "What is the purpose of the Dodge tool?",
+                options: [
+                    "Brighten areas",
+                    "Blur image",
+                    "Remove red-eye",
+                    "Warp objects"
+                ],
+                correctIndex: 0,
+                explanation: "Based on traditional darkroom photography techniques, the Dodge tool lightens (brightens) specific areas of an image, whereas the Burn tool darkens them."
+            },
+            {
+                id: 4,
+                module: "Module I",
+                category: "Adobe Photoshop",
+                question: "What does the Pen tool create in Photoshop?",
+                options: [
+                    "Gradients",
+                    "Vector paths",
+                    "Pixel-based shapes",
+                    "Text layers"
+                ],
+                correctIndex: 1,
+                explanation: "The Pen tool creates smooth, precision vector paths (work paths, shape paths, or selections) defined by anchor points and direction handles."
+            },
+
+            // ==================== MODULE I: ADOBE ILLUSTRATOR (Q5 - Q7, 6 Marks) ====================
+            {
+                id: 5,
+                module: "Module I",
+                category: "Adobe Illustrator",
+                question: "The Illustrator tool which is shown as a completely black arrow is called the:",
+                options: [
+                    "Paint Tool",
+                    "Direct Selection Tool",
+                    "Selection Tool",
+                    "Anchor Tool"
+                ],
+                correctIndex: 2,
+                explanation: "The solid black arrow in Adobe Illustrator is the Selection Tool (shortcut V), used to select, move, and transform entire objects or groups, whereas the white arrow is the Direct Selection Tool (A)."
+            },
+            {
+                id: 6,
+                module: "Module I",
+                category: "Adobe Illustrator",
+                question: "Which of the following is used to convert a raster image to a vector image?",
+                options: [
+                    "Live Trace",
+                    "Live Pixels",
+                    "Live Convert",
+                    "Live Paint"
+                ],
+                correctIndex: 0,
+                explanation: "Live Trace (known as Image Trace in newer Creative Cloud releases) converts raster bitmap images (JPEG, PNG, PSD) into editable vector paths."
+            },
+            {
+                id: 7,
+                module: "Module I",
+                category: "Adobe Illustrator",
+                question: "A line that is drawn in Adobe Illustrator that finishes where it began is called a:",
+                options: [
+                    "Open Path",
+                    "Symbol",
+                    "Closed Path",
+                    "Closed Vector"
+                ],
+                correctIndex: 2,
+                explanation: "A Closed Path has continuous anchor points with no separate endpoints—its starting point and ending point meet to form a closed shape."
+            },
+
+            // ==================== MODULE I: HTML & HTML5 (Q8 - Q11, 8 Marks) ====================
+            {
+                id: 8,
+                module: "Module I",
+                category: "HTML & HTML5",
+                question: "Which character is used to indicate an end tag?",
+                options: [
+                    "<",
+                    "*",
+                    "/",
+                    "^"
+                ],
+                correctIndex: 2,
+                explanation: "A forward slash (/) placed immediately after the opening angle bracket (e.g., </p> or </div>) denotes an HTML closing/end tag."
+            },
+            {
+                id: 9,
+                module: "Module I",
+                category: "HTML & HTML5",
+                question: "An <iframe> is used to display a web page within a web page.",
+                options: [
+                    "False",
+                    "True",
+                    "There is no such thing as an <iframe>",
+                    "Only in HTML4"
+                ],
+                correctIndex: 1,
+                explanation: "True — the HTML <iframe> (Inline Frame) element embeds another HTML document/web page inside the current web page."
+            },
+            {
+                id: 10,
+                module: "Module I",
+                category: "HTML & HTML5",
+                question: "The HTML <canvas> element is used to:",
+                options: [
+                    "Manipulate data in MySQL",
+                    "Display database records",
+                    "Create draggable elements",
+                    "Draw graphics"
+                ],
+                correctIndex: 3,
+                explanation: "The HTML5 <canvas> element provides a drawable region on a webpage used to render 2D graphics, shapes, charts, and animations dynamically via JavaScript."
+            },
+            {
+                id: 11,
+                module: "Module I",
+                category: "HTML & HTML5",
+                question: "Which HTML element is used to display a scalar measurement within a range?",
+                options: [
+                    "<range>",
+                    "<measure>",
+                    "<gauge>",
+                    "<meter>"
+                ],
+                correctIndex: 3,
+                explanation: "The HTML5 <meter> tag defines a scalar measurement within a known range or a fractional value (such as disk usage or exam score gauge)."
+            },
+
+            // ==================== MODULE I: WORDPRESS (Q12 - Q15, 8 Marks) ====================
+            {
+                id: 12,
+                module: "Module I",
+                category: "WordPress",
+                question: "Which WordPress type can be installed on a user's computer?",
+                options: [
+                    "WordPress.com",
+                    "WordPress.org",
+                    "Both",
+                    "None of these"
+                ],
+                correctIndex: 1,
+                explanation: "WordPress.org provides the free, open-source self-hosted WordPress software package that can be downloaded and installed on a local computer (using XAMPP/WAMP) or web server."
+            },
+            {
+                id: 13,
+                module: "Module I",
+                category: "WordPress",
+                question: "Which database is required by WordPress?",
+                options: [
+                    "MySQL",
+                    "MongoDB",
+                    "RDB",
+                    "None of these"
+                ],
+                correctIndex: 0,
+                explanation: "WordPress is built with PHP and requires a MySQL (or MariaDB) relational database to store posts, pages, users, settings, and plugin data."
+            },
+            {
+                id: 14,
+                module: "Module I",
+                category: "WordPress",
+                question: "What is the default post category in WordPress?",
+                options: [
+                    "The first category",
+                    "Uncategorized",
+                    "No category",
+                    "None of these"
+                ],
+                correctIndex: 1,
+                explanation: "By default, WordPress assigns any newly published post without a chosen category to 'Uncategorized'."
+            },
+            {
+                id: 15,
+                module: "Module I",
+                category: "WordPress",
+                question: "Which of these is an anti-spam plugin in WordPress?",
+                options: [
+                    "Akismet",
+                    "BuddyPress",
+                    "WP Forms",
+                    "None of these"
+                ],
+                correctIndex: 0,
+                explanation: "Akismet Anti-Spam comes pre-packaged with WordPress and automatically filters malicious and spam comments and contact form submissions."
+            },
+
+            // ==================== MODULE II: DM OVERVIEW, MOBILE & VIDEO MARKETING (Q16 - Q18, 6 Marks) ====================
+            {
+                id: 16,
+                module: "Module II",
+                category: "Digital Marketing Overview",
+                question: "Who is the founder of digital marketing?",
+                options: [
+                    "Guglielmo Marconi",
+                    "Ray Tomlinson",
+                    "N.H. Borden",
+                    "W. Anderson"
+                ],
+                correctIndex: 0,
+                explanation: "Guglielmo Marconi is widely credited in digital marketing history as the pioneer of wireless radio transmission (1896), marking the earliest form of electronic broadcast communication to reach an audience."
+            },
+            {
+                id: 17,
+                module: "Module II",
+                category: "Mobile Marketing",
+                question: "What is location-based marketing?",
+                options: [
+                    "Marketing products based on the time of day",
+                    "Marketing products based on the weather",
+                    "Marketing products based on the location of the customer",
+                    "None of the above"
+                ],
+                correctIndex: 2,
+                explanation: "Location-based marketing leverages mobile GPS, geofencing, or IP data to deliver targeted promotions and ads to consumers based on their physical geographic location."
+            },
+            {
+                id: 18,
+                module: "Module II",
+                category: "Video Marketing",
+                question: "What is a YouTube channel trailer?",
+                options: [
+                    "A video ad promoting a product or service",
+                    "A short video introducing a YouTube channel",
+                    "A video tutorial on how to use a product",
+                    "A compilation of funny clips"
+                ],
+                correctIndex: 1,
+                explanation: "A YouTube channel trailer is a brief introductory video pinned at the top of a channel page for unsubscribed visitors to showcase what the channel offers and encourage subscriptions."
+            },
+
+            // ==================== MODULE II: SOCIAL MEDIA MARKETING (Q19 - Q22, 8 Marks) ====================
+            {
+                id: 19,
+                module: "Module II",
+                category: "Facebook Marketing",
+                question: "What is the name of Facebook's analytic package?",
+                options: [
+                    "Princeps",
+                    "GlassDoor",
+                    "Curator",
+                    "Insights"
+                ],
+                correctIndex: 3,
+                explanation: "Facebook Insights (Meta Business Suite Insights) is Facebook's built-in analytics dashboard for tracking page reach, post engagement, audience demographics, and growth."
+            },
+            {
+                id: 20,
+                module: "Module II",
+                category: "Instagram Marketing",
+                question: "What is the maximum number of hashtags you can use in an Instagram post?",
+                options: [
+                    "10",
+                    "20",
+                    "30",
+                    "40"
+                ],
+                correctIndex: 2,
+                explanation: "Instagram allows up to 30 hashtags on a regular feed post (and up to 10 hashtags on an Instagram Story)."
+            },
+            {
+                id: 21,
+                module: "Module II",
+                category: "Twitter Marketing",
+                question: "What is a Twitter moment?",
+                options: [
+                    "A tweet that receives a high number of likes and retweets",
+                    "A curated collection of tweets on a particular topic",
+                    "A Twitter ad format that displays a single image or video",
+                    "None of the above"
+                ],
+                correctIndex: 1,
+                explanation: "A Twitter Moment is a curated story or collection of multiple tweets grouped together around a specific event, breaking news story, or topic."
+            },
+            {
+                id: 22,
+                module: "Module II",
+                category: "Pinterest Marketing",
+                question: "What are Rich Pins on Pinterest?",
+                options: [
+                    "Pins that are more visually appealing than regular pins",
+                    "Pins that contain more detailed information than regular pins",
+                    "Pins that are only available to verified Pinterest users",
+                    "Pins that are promoted by Pinterest"
+                ],
+                correctIndex: 1,
+                explanation: "Rich Pins automatically sync extra metadata directly from a linked website—such as live product pricing, availability, recipe ingredients, or article headlines."
+            },
+
+            // ==================== MODULE II: EMAIL MARKETING, CONTENT MARKETING & SEO (Q23 - Q25, 6 Marks) ====================
+            {
+                id: 23,
+                module: "Module II",
+                category: "Email Marketing",
+                question: "A method of marketing by electronic mail wherein the recipient of the message has consented to receive it is called:",
+                options: [
+                    "Search marketing",
+                    "Internet advertising",
+                    "Permission-based email marketing",
+                    "Social web marketing"
+                ],
+                correctIndex: 2,
+                explanation: "Permission-based email marketing sends promotional or informational emails exclusively to subscribers who have explicitly opted in to receive communications."
+            },
+            {
+                id: 24,
+                module: "Module II",
+                category: "Email Marketing",
+                question: "What is A/B testing in email marketing?",
+                options: [
+                    "Sending two different versions of an email to a small group of people to see which version performs better",
+                    "Sending the same email to everyone on the email list",
+                    "Sending a message to a specific group of people on the email list",
+                    "None of the above"
+                ],
+                correctIndex: 0,
+                explanation: "A/B (split) testing sends two variations of an email (differing in subject line, CTA, or layout) to test subsets to determine which version achieves higher open or click-through rates."
+            },
+            {
+                id: 25,
+                module: "Module II",
+                category: "Introduction to SEO",
+                question: "What do you mean by backlink?",
+                options: [
+                    "Outgoing link",
+                    "Incoming link",
+                    "Invariant link",
+                    "External link"
+                ],
+                correctIndex: 1,
+                explanation: "A backlink (also called an inbound or incoming link) is a hyperlink from an external website pointing to a page on your website, serving as a key authority signal in SEO."
+            }
+        ];
+
+        // ==================== EXAM CONFIGURATION & STATE ====================
+        const EXAM_DURATION_SECONDS = 60 * 60; // 1 Hour = 3600 seconds
+        const MARKS_PER_QUESTION = 2;
+        const PASSING_SCORE = 20; // 40% of 50
+
+        let state = {
+            candidateName: "",
+            candidateId: "",
+            currentQuestionIndex: 0,
+            answers: Array(EXAM_QUESTIONS.length).fill(null), // null or 0..3
+            visited: Array(EXAM_QUESTIONS.length).fill(false),
+            markedForReview: Array(EXAM_QUESTIONS.length).fill(false),
+            remainingSeconds: EXAM_DURATION_SECONDS,
+            timerInterval: null,
+            isSubmitted: false,
+            submissionReason: "Submitted Manually",
+            viewMode: "single" // 'single' or 'all'
+        };
+
+        // ==================== DOM ELEMENTS ====================
+        const setupScreen = document.getElementById("setup-screen");
+        const examScreen = document.getElementById("exam-screen");
+        const resultsScreen = document.getElementById("results-screen");
+
+        const candidateForm = document.getElementById("candidate-form");
+        const candidateNameInput = document.getElementById("candidate-name");
+        const candidateIdInput = document.getElementById("candidate-id");
+        const setupError = document.getElementById("setup-error");
+
+        const timerContainer = document.getElementById("timer-container");
+        const timerDisplay = document.getElementById("timer-display");
+        const timerIcon = document.getElementById("timer-icon");
+        const examProgressBar = document.getElementById("exam-progress-bar");
+
+        const singleQuestionContainer = document.getElementById("single-question-container");
+        const allQuestionsContainer = document.getElementById("all-questions-container");
+        const viewSingleBtn = document.getElementById("view-single-btn");
+        const viewAllBtn = document.getElementById("view-all-btn");
+
+        const confirmModal = document.getElementById("confirm-modal");
+        const timeoutModal = document.getElementById("timeout-modal");
+
+        // ==================== HELPER FUNCTIONS ====================
+        function formatTimeHHMMSS(totalSeconds) {
+            const hrs = Math.floor(totalSeconds / 3600);
+            const mins = Math.floor((totalSeconds % 3600) / 60);
+            const secs = totalSeconds % 60;
+            return [
+                String(hrs).padStart(2, "0"),
+                String(mins).padStart(2, "0"),
+                String(secs).padStart(2, "0")
+            ].join(":");
+        }
+
+        function formatTimeMMSS(totalSeconds) {
+            const mins = Math.floor(totalSeconds / 60);
+            const secs = totalSeconds % 60;
+            return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+        }
+
+        // ==================== 1. START EXAM FLOW ====================
+        candidateForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = candidateNameInput.value.trim();
+            const id = candidateIdInput.value.trim();
+
+            if (!name || !id) {
+                setupError.classList.remove("hidden");
+                return;
+            }
+            setupError.classList.add("hidden");
+
+            // Initialize state
+            state.candidateName = name;
+            state.candidateId = id;
+            state.currentQuestionIndex = 0;
+            state.answers = Array(EXAM_QUESTIONS.length).fill(null);
+            state.visited = Array(EXAM_QUESTIONS.length).fill(false);
+            state.visited[0] = true;
+            state.markedForReview = Array(EXAM_QUESTIONS.length).fill(false);
+            state.remainingSeconds = EXAM_DURATION_SECONDS;
+            state.isSubmitted = false;
+            state.submissionReason = "Submitted Manually";
+            state.viewMode = "single";
+
+            // Populate Header Info
+            document.getElementById("display-candidate-name").textContent = state.candidateName;
+            document.getElementById("display-candidate-id").textContent = state.candidateId;
+
+            // Transition Screens
+            setupScreen.classList.add("hidden");
+            resultsScreen.classList.add("hidden");
+            examScreen.classList.remove("hidden");
+            examScreen.classList.add("flex");
+
+            // Render UI & Start Timer
+            renderQuestionPalette();
+            renderCurrentQuestion();
+            updateCountsAndProgress();
+            startTimer();
+        });
+
+        // ==================== 2. STRICT 1-HOUR COUNTDOWN TIMER ====================
+        function startTimer() {
+            if (state.timerInterval) clearInterval(state.timerInterval);
+            updateTimerVisuals();
+
+            state.timerInterval = setInterval(() => {
+                if (state.isSubmitted) {
+                    clearInterval(state.timerInterval);
+                    return;
+                }
+
+                state.remainingSeconds--;
+
+                if (state.remainingSeconds <= 0) {
+                    state.remainingSeconds = 0;
+                    updateTimerVisuals();
+                    clearInterval(state.timerInterval);
+                    handleAutoTimeoutSubmit();
+                    return;
+                }
+
+                updateTimerVisuals();
+            }, 1000);
+        }
+
+        function updateTimerVisuals() {
+            timerDisplay.textContent = formatTimeHHMMSS(state.remainingSeconds);
+
+            // Reset classes
+            timerContainer.classList.remove(
+                "bg-slate-900", "border-slate-800",
+                "bg-amber-600", "border-amber-500",
+                "bg-rose-600", "border-rose-500", "timer-critical"
+            );
+            timerIcon.classList.remove("text-emerald-400", "text-amber-200", "text-white");
+
+            if (state.remainingSeconds <= 120) {
+                // Under 2 minutes: Pulse Red
+                timerContainer.classList.add("bg-rose-600", "border-rose-500", "timer-critical");
+                timerIcon.classList.add("text-white");
+            } else if (state.remainingSeconds <= 600) {
+                // Under 10 minutes: Amber/Orange warning
+                timerContainer.classList.add("bg-amber-600", "border-amber-500");
+                timerIcon.classList.add("text-amber-200");
+            } else {
+                // Normal state
+                timerContainer.classList.add("bg-slate-900", "border-slate-800");
+                timerIcon.classList.add("text-emerald-400");
+            }
+        }
+
+        // ==================== 3. QUESTION RENDERING & NAVIGATION ====================
+        function renderCurrentQuestion() {
+            const idx = state.currentQuestionIndex;
+            state.visited[idx] = true;
+            const q = EXAM_QUESTIONS[idx];
+
+            document.getElementById("question-counter-badge").textContent = `Question ${idx + 1} of ${EXAM_QUESTIONS.length}`;
+            const moduleBadge = document.getElementById("question-module-badge");
+            moduleBadge.textContent = q.module;
+            if (q.module === "Module I") {
+                moduleBadge.className = "px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200/70 font-bold text-xs";
+            } else {
+                moduleBadge.className = "px-2.5 py-1 rounded-lg bg-purple-50 text-purple-700 border border-purple-200/70 font-bold text-xs";
+            }
+            document.getElementById("question-category-badge").textContent = q.category;
+            document.getElementById("question-text").textContent = `${idx + 1}. ${q.question}`;
+
+            // Update Mark for Review button label
+            const markBtnText = document.getElementById("mark-review-text");
+            markBtnText.textContent = state.markedForReview[idx]
+                ? "Unmark Review & Next"
+                : "Mark for Review & Next";
+
+            // Render Options
+            const optionsContainer = document.getElementById("options-container");
+            optionsContainer.innerHTML = "";
+            const optionLetters = ["A", "B", "C", "D"];
+
+            q.options.forEach((optionText, optIdx) => {
+                const isSelected = state.answers[idx] === optIdx;
+
+                const optionBtn = document.createElement("button");
+                optionBtn.type = "button";
+                optionBtn.disabled = state.isSubmitted;
+                optionBtn.setAttribute("role", "radio");
+                optionBtn.setAttribute("aria-checked", isSelected ? "true" : "false");
+
+                optionBtn.className = `w-full text-left p-4 rounded-xl border-2 transition-all flex items-center gap-3.5 cursor-pointer ${
+                    isSelected
+                        ? "border-indigo-600 bg-indigo-50/70 text-indigo-950 shadow-sm"
+                        : "border-slate-200 hover:border-indigo-300 hover:bg-slate-50 text-slate-800"
+                }`;
+
+                optionBtn.innerHTML = `
+                    <span class="w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold shrink-0 transition-colors ${
+                        isSelected
+                            ? "bg-indigo-600 text-white"
+                            : "bg-slate-100 text-slate-600"
+                    }">
+                        ${optionLetters[optIdx]}
+                    </span>
+                    <span class="text-sm sm:text-base font-medium leading-snug">${escapeHTML(optionText)}</span>
+                `;
+
+                optionBtn.addEventListener("click", () => {
+                    if (state.isSubmitted) return;
+                    state.answers[idx] = optIdx;
+                    renderCurrentQuestion();
+                    renderQuestionPalette();
+                    updateCountsAndProgress();
+                });
+
+                optionsContainer.appendChild(optionBtn);
+            });
+
+            // Prev / Next button states
+            document.getElementById("prev-question-btn").disabled = idx === 0;
+            const nextBtnSpan = document.querySelector("#next-question-btn span");
+            nextBtnSpan.textContent = idx === EXAM_QUESTIONS.length - 1 ? "Save" : "Save & Next";
+
+            renderQuestionPalette();
+            updateCountsAndProgress();
+        }
+
+        function renderAllQuestionsView() {
+            allQuestionsContainer.innerHTML = "";
+            const optionLetters = ["A", "B", "C", "D"];
+
+            EXAM_QUESTIONS.forEach((q, idx) => {
+                state.visited[idx] = true;
+                const card = document.createElement("div");
+                card.className = "bg-white rounded-2xl border border-slate-200 p-6 shadow-sm";
+
+                const modPillClass = q.module === "Module I"
+                    ? "bg-blue-50 text-blue-700 border-blue-200/70"
+                    : "bg-purple-50 text-purple-700 border-purple-200/70";
+
+                const headerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-bold text-xs">Q${idx + 1}</span>
+                            <span class="px-2 py-0.5 rounded-md border text-xs font-bold ${modPillClass}">${q.module}</span>
+                            <span class="text-xs text-slate-500 font-medium">${q.category}</span>
+                        </div>
+                        <button type="button" data-review-idx="${idx}"
+                            class="all-view-review-btn text-xs font-semibold px-2.5 py-1 rounded-lg border transition cursor-pointer ${
+                                state.markedForReview[idx]
+                                    ? "bg-amber-100 border-amber-300 text-amber-800"
+                                    : "bg-slate-50 border-slate-200 text-slate-600 hover:bg-amber-50"
+                            }">
+                            ${state.markedForReview[idx] ? "★ Marked for Review" : "☆ Mark for Review"}
+                        </button>
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-4">${idx + 1}. ${escapeHTML(q.question)}</h3>
+                `;
+
+                const optionsWrapper = document.createElement("div");
+                optionsWrapper.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
+
+                q.options.forEach((optText, optIdx) => {
+                    const isSelected = state.answers[idx] === optIdx;
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.disabled = state.isSubmitted;
+                    btn.className = `text-left p-3.5 rounded-xl border-2 flex items-center gap-3 transition cursor-pointer ${
+                        isSelected
+                            ? "border-indigo-600 bg-indigo-50/70 text-indigo-950"
+                            : "border-slate-200 hover:border-indigo-300 text-slate-700"
+                    }`;
+                    btn.innerHTML = `
+                        <span class="w-7 h-7 rounded-md flex items-center justify-center text-xs font-bold shrink-0 ${
+                            isSelected ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-600"
+                        }">${optionLetters[optIdx]}</span>
+                        <span class="text-sm font-medium">${escapeHTML(optText)}</span>
+                    `;
+                    btn.addEventListener("click", () => {
+                        if (state.isSubmitted) return;
+                        state.answers[idx] = optIdx;
+                        renderAllQuestionsView();
+                        renderQuestionPalette();
+                        updateCountsAndProgress();
+                    });
+                    optionsWrapper.appendChild(btn);
+                });
+
+                card.innerHTML = headerHTML;
+                card.appendChild(optionsWrapper);
+                allQuestionsContainer.appendChild(card);
+            });
+
+            // Attach review toggle listeners in All View
+            document.querySelectorAll(".all-view-review-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    if (state.isSubmitted) return;
+                    const qIdx = Number(btn.getAttribute("data-review-idx"));
+                    state.markedForReview[qIdx] = !state.markedForReview[qIdx];
+                    renderAllQuestionsView();
+                    renderQuestionPalette();
+                    updateCountsAndProgress();
+                });
+            });
+        }
+
+        function renderQuestionPalette() {
+            const grid = document.getElementById("question-palette-grid");
+            grid.innerHTML = "";
+
+            EXAM_QUESTIONS.forEach((_, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.textContent = idx + 1;
+
+                const isCurrent = state.viewMode === "single" && state.currentQuestionIndex === idx;
+                const isAnswered = state.answers[idx] !== null;
+                const isReview = state.markedForReview[idx];
+                const isVisited = state.visited[idx];
+
+                let statusClasses = "bg-slate-100 border-slate-300 text-slate-700 hover:bg-slate-200"; // Not Visited
+
+                if (isReview) {
+                    statusClasses = "bg-amber-400 border-amber-500 text-slate-950 font-bold";
+                } else if (isAnswered) {
+                    statusClasses = "bg-emerald-500 border-emerald-600 text-white font-bold";
+                } else if (isVisited) {
+                    statusClasses = "bg-rose-100 border-rose-300 text-rose-800 font-semibold";
+                }
+
+                const ringClass = isCurrent ? "ring-2 ring-offset-2 ring-indigo-600 scale-105" : "";
+
+                btn.className = `h-10 rounded-xl border text-sm font-semibold transition-all cursor-pointer flex items-center justify-center ${statusClasses} ${ringClass}`;
+
+                btn.addEventListener("click", () => {
+                    state.currentQuestionIndex = idx;
+                    if (state.viewMode === "all") {
+                        switchViewMode("single");
+                    } else {
+                        renderCurrentQuestion();
+                    }
+                });
+
+                grid.appendChild(btn);
+            });
+        }
+
+        function updateCountsAndProgress() {
+            let answered = 0;
+            let review = 0;
+            let unansweredVisited = 0;
+            let notVisited = 0;
+
+            EXAM_QUESTIONS.forEach((_, idx) => {
+                if (state.answers[idx] !== null) answered++;
+                if (state.markedForReview[idx]) {
+                    review++;
+                } else if (state.answers[idx] === null) {
+                    if (state.visited[idx]) {
+                        unansweredVisited++;
+                    } else {
+                        notVisited++;
+                    }
+                }
+            });
+
+            document.getElementById("count-answered").textContent = answered;
+            document.getElementById("count-review").textContent = review;
+            document.getElementById("count-unanswered").textContent = unansweredVisited;
+            document.getElementById("count-not-visited").textContent = notVisited;
+            document.getElementById("palette-answered-summary").textContent = `${answered} / ${EXAM_QUESTIONS.length} Answered`;
+
+            const percent = Math.round((answered / EXAM_QUESTIONS.length) * 100);
+            examProgressBar.style.width = `${percent}%`;
+        }
+
+        // Navigation & Action Button Event Listeners
+        document.getElementById("prev-question-btn").addEventListener("click", () => {
+            if (state.currentQuestionIndex > 0) {
+                state.currentQuestionIndex--;
+                renderCurrentQuestion();
+            }
+        });
+
+        document.getElementById("next-question-btn").addEventListener("click", () => {
+            if (state.currentQuestionIndex < EXAM_QUESTIONS.length - 1) {
+                state.currentQuestionIndex++;
+                renderCurrentQuestion();
+            } else {
+                renderQuestionPalette();
+                updateCountsAndProgress();
+            }
+        });
+
+        document.getElementById("clear-response-btn").addEventListener("click", () => {
+            if (state.isSubmitted) return;
+            const idx = state.currentQuestionIndex;
+            state.answers[idx] = null;
+            renderCurrentQuestion();
+        });
+
+        document.getElementById("mark-review-btn").addEventListener("click", () => {
+            if (state.isSubmitted) return;
+            const idx = state.currentQuestionIndex;
+            state.markedForReview[idx] = !state.markedForReview[idx];
+            if (state.currentQuestionIndex < EXAM_QUESTIONS.length - 1) {
+                state.currentQuestionIndex++;
+            }
+            renderCurrentQuestion();
+        });
+
+        // View Mode Switchers (Single vs All Questions)
+        function switchViewMode(mode) {
+            state.viewMode = mode;
+            if (mode === "single") {
+                viewSingleBtn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-indigo-700 shadow-sm transition cursor-pointer";
+                viewAllBtn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer";
+                singleQuestionContainer.classList.remove("hidden");
+                allQuestionsContainer.classList.add("hidden");
+                renderCurrentQuestion();
+            } else {
+                viewAllBtn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-indigo-700 shadow-sm transition cursor-pointer";
+                viewSingleBtn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition cursor-pointer";
+                singleQuestionContainer.classList.add("hidden");
+                allQuestionsContainer.classList.remove("hidden");
+                renderAllQuestionsView();
+                renderQuestionPalette();
+                updateCountsAndProgress();
+            }
+        }
+
+        viewSingleBtn.addEventListener("click", () => switchViewMode("single"));
+        viewAllBtn.addEventListener("click", () => switchViewMode("all"));
+
+        // ==================== 4. SUBMISSION & TIMEOUT HANDLING ====================
+        function openSubmitConfirmationModal() {
+            if (state.isSubmitted) return;
+            const answered = state.answers.filter(a => a !== null).length;
+            const review = state.markedForReview.filter(Boolean).length;
+            const unanswered = EXAM_QUESTIONS.length - answered;
+
+            document.getElementById("modal-answered-count").textContent = answered;
+            document.getElementById("modal-review-count").textContent = review;
+            document.getElementById("modal-unanswered-count").textContent = unanswered;
+
+            confirmModal.classList.remove("hidden");
+            confirmModal.classList.add("flex");
+        }
+
+        document.getElementById("open-submit-modal-btn").addEventListener("click", openSubmitConfirmationModal);
+        document.getElementById("sidebar-submit-btn").addEventListener("click", openSubmitConfirmationModal);
+
+        document.getElementById("cancel-submit-btn").addEventListener("click", () => {
+            confirmModal.classList.add("hidden");
+            confirmModal.classList.remove("flex");
+        });
+
+        document.getElementById("confirm-submit-btn").addEventListener("click", () => {
+            confirmModal.classList.add("hidden");
+            confirmModal.classList.remove("flex");
+            finalizeAndSubmitExam("Submitted Manually");
+        });
+
+        function handleAutoTimeoutSubmit() {
+            // Immediately lock all inputs
+            state.isSubmitted = true;
+            confirmModal.classList.add("hidden");
+            confirmModal.classList.remove("flex");
+
+            // Disable all interactive inputs in exam screen
+            examScreen.querySelectorAll("button, input").forEach(el => {
+                el.disabled = true;
+            });
+
+            // Show Timeout Modal
+            timeoutModal.classList.remove("hidden");
+            timeoutModal.classList.add("flex");
+        }
+
+        document.getElementById("view-timeout-results-btn").addEventListener("click", () => {
+            timeoutModal.classList.add("hidden");
+            timeoutModal.classList.remove("flex");
+            finalizeAndSubmitExam("Auto-Submitted on Timeout");
+        });
+
+        // ==================== 5. RESULTS & SCORECARD CALCULATION ====================
+        function finalizeAndSubmitExam(reason) {
+            state.isSubmitted = true;
+            state.submissionReason = reason;
+            if (state.timerInterval) clearInterval(state.timerInterval);
+
+            // Calculate scores
+            let correctCount = 0;
+            let wrongCount = 0;
+            let unattemptedCount = 0;
+            let mod1Correct = 0;
+            let mod2Correct = 0;
+
+            EXAM_QUESTIONS.forEach((q, idx) => {
+                const userAns = state.answers[idx];
+                if (userAns === null) {
+                    unattemptedCount++;
+                } else if (userAns === q.correctIndex) {
+                    correctCount++;
+                    if (q.module === "Module I") mod1Correct++;
+                    else mod2Correct++;
+                } else {
+                    wrongCount++;
+                }
+            });
+
+            const totalScore = correctCount * MARKS_PER_QUESTION;
+            const maxScore = EXAM_QUESTIONS.length * MARKS_PER_QUESTION; // 50
+            const percentage = Math.round((totalScore / maxScore) * 100);
+            const isPassed = totalScore >= PASSING_SCORE;
+            const secondsTaken = EXAM_DURATION_SECONDS - state.remainingSeconds;
+
+            // Update Results Header & Badges
+            const reasonBadge = document.getElementById("submission-reason-badge");
+            reasonBadge.textContent = reason;
+            if (reason.includes("Timeout")) {
+                reasonBadge.className = "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-500/20 text-rose-300 border border-rose-500/30";
+            } else {
+                reasonBadge.className = "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-500/30";
+            }
+
+            document.getElementById("result-candidate-info").textContent = `${state.candidateName} • ${state.candidateId}`;
+
+            const passFailBadge = document.getElementById("pass-fail-badge");
+            if (isPassed) {
+                passFailBadge.textContent = "PASSED";
+                passFailBadge.className = "px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-3 bg-emerald-100 text-emerald-800 border border-emerald-200";
+            } else {
+                passFailBadge.textContent = "FAILED";
+                passFailBadge.className = "px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-3 bg-rose-100 text-rose-800 border border-rose-200";
+            }
+
+            document.getElementById("final-score").textContent = totalScore;
+            document.getElementById("final-percentage").textContent = `${percentage}%`;
+            document.getElementById("stat-correct").textContent = correctCount;
+            document.getElementById("stat-wrong").textContent = wrongCount;
+            document.getElementById("stat-unattempted").textContent = unattemptedCount;
+            document.getElementById("stat-time-taken").textContent = formatTimeMMSS(secondsTaken);
+
+            // Module-wise breakdown updates (Module I: 15 Qs = 30 Marks, Module II: 10 Qs = 20 Marks)
+            const mod1Score = mod1Correct * MARKS_PER_QUESTION;
+            const mod2Score = mod2Correct * MARKS_PER_QUESTION;
+            document.getElementById("mod1-score-text").textContent = `${mod1Score} / 30`;
+            document.getElementById("mod1-progress-bar").style.width = `${Math.round((mod1Score / 30) * 100)}%`;
+            document.getElementById("mod1-detail-text").textContent = `${mod1Correct} of 15 questions correct (${Math.round((mod1Correct / 15) * 100)}%)`;
+
+            document.getElementById("mod2-score-text").textContent = `${mod2Score} / 20`;
+            document.getElementById("mod2-progress-bar").style.width = `${Math.round((mod2Score / 20) * 100)}%`;
+            document.getElementById("mod2-detail-text").textContent = `${mod2Correct} of 10 questions correct (${Math.round((mod2Correct / 10) * 100)}%)`;
+
+            // Render Detailed Review Cards
+            renderReviewList("all");
+
+            // Switch to Results Screen
+            examScreen.classList.add("hidden");
+            examScreen.classList.remove("flex");
+            resultsScreen.classList.remove("hidden");
+            resultsScreen.classList.add("flex");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function renderReviewList(filterType) {
+            const container = document.getElementById("review-list-container");
+            container.innerHTML = "";
+            const optionLetters = ["A", "B", "C", "D"];
+
+            EXAM_QUESTIONS.forEach((q, idx) => {
+                const userAns = state.answers[idx];
+                const isUnattempted = userAns === null;
+                const isCorrect = !isUnattempted && userAns === q.correctIndex;
+                const isWrong = !isUnattempted && userAns !== q.correctIndex;
+
+                if (filterType === "correct" && !isCorrect) return;
+                if (filterType === "wrong" && !isWrong) return;
+                if (filterType === "unattempted" && !isUnattempted) return;
+
+                let statusBadge = "";
+                let borderAccent = "border-slate-200";
+
+                if (isCorrect) {
+                    statusBadge = `<span class="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-bold">✓ Correct (+2 Marks)</span>`;
+                    borderAccent = "border-emerald-200";
+                } else if (isWrong) {
+                    statusBadge = `<span class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-800 text-xs font-bold">✕ Incorrect (0 Marks)</span>`;
+                    borderAccent = "border-rose-200";
+                } else {
+                    statusBadge = `<span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">− Unattempted (0 Marks)</span>`;
+                }
+
+                const optionsHTML = q.options.map((optText, optIdx) => {
+                    const isUserChoice = userAns === optIdx;
+                    const isRightAnswer = q.correctIndex === optIdx;
+
+                    let optClass = "border-slate-200 bg-white text-slate-700";
+                    let tagHTML = "";
+
+                    if (isRightAnswer) {
+                        optClass = "border-emerald-500 bg-emerald-50/80 text-emerald-950 font-semibold";
+                        tagHTML = `<span class="ml-auto text-xs font-bold text-emerald-700">Correct Answer</span>`;
+                    } else if (isUserChoice && !isRightAnswer) {
+                        optClass = "border-rose-400 bg-rose-50/80 text-rose-950 font-semibold";
+                        tagHTML = `<span class="ml-auto text-xs font-bold text-rose-700">Your Answer</span>`;
+                    }
+
+                    return `
+                        <div class="p-3 rounded-xl border ${optClass} flex items-center gap-3 text-sm">
+                            <span class="w-6 h-6 rounded-md flex items-center justify-center text-xs font-bold shrink-0 ${
+                                isRightAnswer ? "bg-emerald-600 text-white" : isUserChoice ? "bg-rose-600 text-white" : "bg-slate-100 text-slate-600"
+                            }">${optionLetters[optIdx]}</span>
+                            <span>${escapeHTML(optText)}</span>
+                            ${tagHTML}
+                        </div>
+                    `;
+                }).join("");
+
+                const card = document.createElement("div");
+                card.className = `bg-white rounded-2xl border ${borderAccent} p-6 shadow-sm space-y-4`;
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Question ${idx + 1} • ${q.module} — ${q.category}</span>
+                        ${statusBadge}
+                    </div>
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900">${escapeHTML(q.question)}</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        ${optionsHTML}
+                    </div>
+                    <div class="bg-indigo-50/60 border border-indigo-100 rounded-xl p-3.5 text-xs sm:text-sm text-slate-700">
+                        <strong class="text-indigo-900">Explanation:</strong> ${escapeHTML(q.explanation)}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+            if (container.innerHTML === "") {
+                container.innerHTML = `
+                    <div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-slate-500 text-sm">
+                        No questions match the selected filter.
+                    </div>
+                `;
+            }
+        }
+
+        // Review Filter Buttons
+        document.querySelectorAll(".review-filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".review-filter-btn").forEach(b => {
+                    b.className = "review-filter-btn px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 cursor-pointer";
+                });
+                btn.className = "review-filter-btn px-3 py-1.5 rounded-lg bg-slate-900 text-white cursor-pointer";
+                renderReviewList(btn.getAttribute("data-filter"));
+            });
+        });
+
+        // Retake Exam Reset
+        document.getElementById("retake-exam-btn").addEventListener("click", () => {
+            if (state.timerInterval) clearInterval(state.timerInterval);
+            state.isSubmitted = false;
+
+            // Re-enable all buttons inside examScreen
+            examScreen.querySelectorAll("button, input").forEach(el => {
+                el.disabled = false;
+            });
+
+            resultsScreen.classList.add("hidden");
+            resultsScreen.classList.remove("flex");
+            setupScreen.classList.remove("hidden");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        // Utility to prevent HTML injection in question/option strings
+        function escapeHTML(str) {
+            return str
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+    </script>
+</body>
+</html>
